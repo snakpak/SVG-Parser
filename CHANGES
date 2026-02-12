@@ -2,6 +2,7 @@ Revision history for Perl extension SVG::Parser.
 
 1.04    TBD
     - Fix case where only XML::Parser installed. [rt.cpan.org #136404]
+    - SVG::Parser::SAX now performs as documented. [rt.cpan.org #69007]
 
 1.03   Sun Mar 30 2008
          - convert to Build.PL (Module::Build)

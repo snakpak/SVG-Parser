@@ -130,6 +130,12 @@ sub import {
 #-------------------------------------------------------------------------------
 # Expat -> SAX compatability
 
+sub parse {
+    my $self = shift;
+    return $self->SUPER::parse_string(@_) if @_ == 1 and not ref $_[0];
+    return $self->SUPER::parse(@_);
+}
+
 # parsefile take a filename or a file handle, parse_file takes a file handle
 sub parsefile {
     my ($self,$source,@args)=@_;

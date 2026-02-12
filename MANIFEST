@@ -20,4 +20,6 @@ t/4-parse.t
 t/5-parsefile.t
 t/6-parse_file.t
 t/7-parsefile2.t
+t/8-saxparse.t
+t/9-expatparse.t
 t/in/svg.xml
