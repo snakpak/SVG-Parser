@@ -68,6 +68,8 @@ sub identify ($$) {
             # it's a tied filehandle?
             no strict 'refs'; 
             $type=ARG_IS_HANDLE if defined &{"${class}::TIEHANDLE"};
+        } elsif (ref($source) eq 'GLOB') {
+            $type = ARG_IS_HANDLE;
         }
     } else {
         # it's an old-style filehandle?
