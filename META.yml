@@ -9,6 +9,8 @@ resources:
   license: http://dev.perl.org/licenses/
 requires:
   SVG: 2
+  Test: 0
+  Test::More: 0
   XML::Parser: 0
   XML::SAX: 0
 provides:
