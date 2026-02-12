@@ -18,4 +18,3 @@ ok(defined $parser);
 
 my $svg=$parser->parse($xml);
 ok(defined $svg);
-
